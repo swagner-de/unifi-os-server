@@ -79,11 +79,8 @@ spec:
               mountPath: /data
               subPath: data
             - name: data
-              mountPath: /var/lib/unifi
+              mountPath: /data/unifi/data
               subPath: unifi
-            - name: data
-              mountPath: /var/lib/mongodb
-              subPath: mongodb
             - name: data
               mountPath: /var/log
               subPath: log
